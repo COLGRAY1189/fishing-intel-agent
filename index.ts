@@ -418,7 +418,7 @@ addEntrypoint({
     days: z.number().int().min(1).max(7).default(3).describe("Number of days to calculate (1-7)"),
   }),
   output: z.object({
-    location: z.object({ latitude: z.number(); longitude: z.number() }),
+    location: z.object({ latitude: z.number(), longitude: z.number() }),
     days: z.array(
       z.object({
         date: z.string(),
